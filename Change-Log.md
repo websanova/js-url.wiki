@@ -5,6 +5,7 @@
 ## v2.0.0
 
 * Support for `tld`, `domain` and `sub domain`.
+* Comes in two versions `url-tld.min.js` and `url.min.js`.
 * Support for arrays in query and hash parameters.
 * Support for  `mailto:` protocol.
 * Passing `url('[]')` now returns entire parsed object for url.
