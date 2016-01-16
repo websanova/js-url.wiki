@@ -2,6 +2,10 @@
 
 *
 
+## v2.1.0
+
+* Update [] to {} for fetching all properties.
+
 ## v2.0.0
 
 * Support for `tld`, `domain` and `sub domain`.
